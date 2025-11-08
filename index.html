@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <!-- Makes the page responsive on all devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Link to the main CSS file -->
+    <link rel="stylesheet" href="./hangman.css">
+    <title>Mazen || Hangman Game</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- Game Header Section -->
+      <div class="game-info">
+        <!-- Game Title -->
+        <div class="game-name">Hangman Game</div>
+
+        <!-- Category Section: Shows the word category (e.g., Movies, Animals...) -->
+        <div class="category">
+          Word From: <span></span>
+        </div>
+      </div>
+
+      <hr>
+
+      <div class="row">
+        <!-- Left Side: Hangman Drawing Area -->
+        <div class="hangman-draw">
+          <div class="the-draw">
+            <!-- Base structure of the hangman -->
+            <div class="the-stand"></div>
+            <div class="the-hang"></div>
+            <div class="the-rope"></div>
+
+            <!-- The man being drawn step by step when user makes mistakes -->
+            <div class="the-man">
+              <div class="head"></div>
+              <div class="body"></div>
+              <div class="hands"></div>
+              <div class="legs"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Letters that player can click -->
+        <div class="letters"></div>
+      </div>
+
+      <hr>
+
+      <!-- Section for displaying guessed letters (correct or incorrect) -->
+      <div class="letters-guess"></div>
+    </div>
+
+    <!-- Success Sound Effect -->
+    <audio id="success" src="./successed-295058.mp3" preload="auto"></audio>
+
+    <!-- Fail Sound Effect -->
+    <audio id="fail" src="./click-234708.mp3" preload="auto"></audio>
+
+    <!-- Link to main JavaScript logic -->
+    <script src="./hangman.js"></script>
+  </body>
+</html>
